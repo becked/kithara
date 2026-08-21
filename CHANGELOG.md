@@ -2,6 +2,14 @@
 
 All notable changes to Kithara are documented in this file.
 
+## [0.5.1] - 2026-08-21
+
+### Security
+- Update frontend build toolchain to resolve 19 Dependabot alerts: vite (6.4.3), rollup (4.62.5), postcss (8.5.26), svelte (5.56.10), @sveltejs/kit (2.70.3), devalue (5.9.1), picomatch (4.0.5), nanoid (3.3.18)
+- Update Tauri to 2.11.5, resolving an origin confusion issue that allowed remote pages to invoke local-only IPC commands (CVE-2026-42184)
+- Update serde_with to 3.22.0 and drop the vulnerable transitive `rand` crates from the dependency graph
+- Align Tauri JavaScript packages with the Rust core: @tauri-apps/api (2.11.1), @tauri-apps/cli (2.11.4), @tauri-apps/plugin-shell (2.3.5)
+
 ## [0.5.0] - 2026-04-01
 
 ### Added
