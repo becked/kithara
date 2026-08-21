@@ -177,7 +177,7 @@ jobs:
         run: |
           # Download vgmstream (ffmpeg comes from apt dependency)
           echo "Downloading vgmstream..."
-          wget -q "https://github.com/vgmstream/vgmstream/releases/latest/download/vgmstream-linux-cli.zip" -O vgmstream.zip
+          wget -q "https://github.com/vgmstream/vgmstream/releases/latest/download/vgmstream-linux.zip" -O vgmstream.zip
           unzip -q vgmstream.zip -d vgmstream-extract/
 
           # Copy vgmstream to binaries folder for Tauri sidecar
