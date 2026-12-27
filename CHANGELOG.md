@@ -2,6 +2,12 @@
 
 All notable changes to Kithara are documented in this file.
 
+## [0.5.2] - 2026-12-26
+
+### Security
+- Update frontend build toolchain to resolve 14 Dependabot alerts: vite (6.4.6), @sveltejs/kit (2.70.4), @sveltejs/adapter-static (3.0.11), devalue (5.9.4), source-map-js (1.3.0)
+- Update the transitive Rust `cookie` crate to 0.18.4, resolving 1 Dependabot alert
+
 ## [0.5.1] - 2026-08-21
 
 ### Security
