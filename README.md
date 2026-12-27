@@ -2,6 +2,8 @@
 
 A cross-platform soundboard and music player for Old World game audio.
 
+**[Download Kithara](https://becked.github.io/kithara/)** for Windows, Mac, or Linux.
+
 Built with [Tauri 2](https://tauri.app/), [Svelte 5](https://svelte.dev/), and Rust.
 
 ![Soundboard](soundboard.png)
