@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kithara: a soundboard for Old World</title>
+<meta name="description" content="Browse, search, and play the sound effects and music from your copy of Old World. Free for Windows, Mac, and Linux.">
+<meta name="theme-color" content="#1a1610">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kithara: a soundboard for Old World">
+<meta property="og:description" content="Browse, search, and play the sound effects and music from your copy of Old World.">
+<meta property="og:url" content="https://becked.github.io/kithara/">
+<meta property="og:image" content="https://becked.github.io/kithara/images/social.jpg">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero wrap">
+	<img class="icon" src="images/icon.png" alt="" width="112" height="112">
+	<h1>Kithara</h1>
+	<p class="lede">Play the sounds and music of Old World outside the game. Browse more than 1,200 sound effects, search by name, and save your favorites.</p>
+
+	<div class="download" id="download">
+		<a class="button" id="primary-download" href="#install">Choose your download</a>
+		<p class="note" id="primary-note">Free for Windows, Mac, and Linux. You need Old World installed.</p>
+	</div>
+</header>
+
+<main>
+	<figure class="shot wrap wide">
+		<img src="images/soundboard.webp" width="1800" height="1081" alt="The Kithara soundboard: sound categories on the left, a search box at the top, and a grid of sounds to click.">
+	</figure>
+
+	<section class="wrap" id="install">
+		<h2>Install Kithara</h2>
+		<p class="section-intro">Version <span data-version>0.5.1</span>. Pick your computer for the download and the steps.</p>
+
+		<details name="platform" id="windows">
+			<summary>Windows</summary>
+			<div class="steps">
+				<p><a class="button" data-asset="_x64-setup.exe" href="https://github.com/becked/kithara/releases/download/v0.5.1/Kithara_0.5.1_x64-setup.exe">Download for Windows</a></p>
+				<ol>
+					<li>Open the downloaded file, whose name ends in <b>setup.exe</b>.</li>
+					<li>Windows may show a blue “Windows protected your PC” message, because the installer isn’t signed. To continue, select <b>More info</b>, then <b>Run anyway</b>.</li>
+					<li>Follow the installer, then open Kithara from the Start menu.</li>
+				</ol>
+				<p class="note">Prefer an MSI package? <a data-asset="_x64_en-US.msi" href="https://github.com/becked/kithara/releases/download/v0.5.1/Kithara_0.5.1_x64_en-US.msi">Download the MSI</a>.</p>
+			</div>
+		</details>
+
+		<details name="platform" id="mac">
+			<summary>Mac <span>Apple silicon</span></summary>
+			<div class="steps">
+				<p><a class="button" data-asset="_aarch64.dmg" href="https://github.com/becked/kithara/releases/download/v0.5.1/Kithara_0.5.1_aarch64.dmg">Download for Mac</a></p>
+				<p>Kithara needs a Mac with an Apple chip (M1 or later). It doesn’t run on Intel Macs. To check yours, open the Apple menu and select <b>About This Mac</b>.</p>
+				<ol>
+					<li>Open the downloaded file and drag Kithara into the <b>Applications</b> folder.</li>
+					<li>Install <a href="https://brew.sh">Homebrew</a> if you don’t have it. The Homebrew site gives you one command to paste into the Terminal app.</li>
+					<li>
+						Kithara uses two free tools to convert the game’s audio. Paste this into Terminal and press Return:
+						<div class="command"><code id="brew">brew install vgmstream ffmpeg</code><button type="button" id="copy" hidden>Copy</button></div>
+					</li>
+					<li>When that finishes, open Kithara.</li>
+				</ol>
+			</div>
+		</details>
+
+		<details name="platform" id="linux">
+			<summary>Linux <span>Debian and Ubuntu, 64-bit Intel or AMD</span></summary>
+			<div class="steps">
+				<p><a class="button" data-asset="_amd64.deb" href="https://github.com/becked/kithara/releases/download/v0.5.1/Kithara_0.5.1_amd64.deb">Download for Linux</a></p>
+				<ol>
+					<li>Open the downloaded <b>.deb</b> file with your software installer, or run <code>sudo apt install ./<span data-asset-name="_amd64.deb">Kithara_0.5.1_amd64.deb</span></code> from your downloads folder.</li>
+					<li>Open Kithara from your applications menu.</li>
+				</ol>
+			</div>
+		</details>
+	</section>
+
+	<section class="wrap">
+		<h2>The first time you open it</h2>
+		<p>Kithara finds Old World on your computer and copies the sounds out of it. Select <b>Start Extraction</b> and wait three or four minutes. You only do this once.</p>
+		<p>To get the soundtrack too, check <b>Include game music</b> before you start. It takes about 795 MB of extra space.</p>
+		<p>After a game update or new DLC, select <b>Sync</b> to add any new sounds.</p>
+	</section>
+
+	<section class="wrap wide music">
+		<img src="images/music-player.webp" width="1102" height="1085" loading="lazy" alt="The Kithara music player, styled like Winamp, with a playlist of Old World tracks.">
+		<div>
+			<h2>Play the soundtrack</h2>
+			<p>The music player puts the game’s soundtrack in one playlist, in a window that looks like it’s from 1998. Select <b>Music</b> in the soundboard to open it.</p>
+		</div>
+	</section>
+
+	<section class="wrap">
+		<h2>If something goes wrong</h2>
+		<h3>“Old World installation not detected”</h3>
+		<p>Kithara looks in the standard install folders for Steam, and for GOG Galaxy on Windows. It can’t find the game on a second drive or in a custom folder yet.</p>
+		<h3>“Required tools not found” on a Mac</h3>
+		<p>The two Homebrew tools are missing. Follow the <a href="#mac">Mac steps</a>, then restart Kithara.</p>
+		<h3>Something else</h3>
+		<p><a href="https://github.com/becked/kithara/issues">Report the problem on GitHub</a>. Say which computer you have and what you saw.</p>
+	</section>
+</main>
+
+<footer class="wrap">
+	<p>Kithara plays audio from your own copy of <a href="https://store.steampowered.com/app/597180/Old_World/">Old World</a>. The download doesn’t include any game audio.</p>
+	<p><a href="https://github.com/becked/kithara">Source code</a> <a href="https://github.com/becked/kithara/releases">All versions</a></p>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
